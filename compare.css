@@ -1,0 +1,72 @@
+/* 由 trial/tools/build.py 從 trial/tools/compare.css 產生，不要手改 */
+:root { color-scheme: light; --sheet: #ffffff; --raise: #f3f3f4; --ink: #1c1c1e; --ink2: #4a4a4d; --line: #d2d2d5; --edge: #6b6b70; --fill: #1c1c1e; --on-fill: #ffffff; --fill2: #6b6b70; --focus: #1c1c1e; --display: var(--text-font); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme]) { color-scheme: dark; --sheet: #1c1c1e; --raise: #2a2a2d; --ink: #f4f4f5; --ink2: #cfcfd3; --line: #4a4a4e; --edge: #9a9aa0; --fill: #f4f4f5; --on-fill: #1c1c1e; --fill2: #9a9aa0; --focus: #f4f4f5; --display: var(--text-font); } }
+@media (prefers-contrast: more) { :root:not([data-theme]) { color-scheme: dark; --sheet: #000000; --raise: #000000; --ink: #ffffff; --ink2: #ffffff; --line: #ffffff; --edge: #ffffff; --fill: #ffff00; --on-fill: #000000; --fill2: #ffffff; --focus: #ffff00; --display: var(--text-font); } }
+:root[data-theme="dark"] { color-scheme: dark; --sheet: #1c1c1e; --raise: #2a2a2d; --ink: #f4f4f5; --ink2: #cfcfd3; --line: #4a4a4e; --edge: #9a9aa0; --fill: #f4f4f5; --on-fill: #1c1c1e; --fill2: #9a9aa0; --focus: #f4f4f5; --display: var(--text-font); }
+:root[data-theme="high"] { color-scheme: dark; --sheet: #000000; --raise: #000000; --ink: #ffffff; --ink2: #ffffff; --line: #ffffff; --edge: #ffffff; --fill: #ffff00; --on-fill: #000000; --fill2: #ffffff; --focus: #ffff00; --display: var(--text-font); }
+/* 三版比較頁：黑白灰、系統字體。重點是截圖，頁面本身不搶。 */
+body { background: var(--sheet); color: var(--ink); }
+.site { container: site / inline-size; }
+.board { max-width: 100rem; margin: 0 auto; padding: 0 1.25rem 4rem; }
+a { color: inherit; text-underline-offset: 0.25em; }
+a:focus-visible, .table-wrap:focus-visible { outline: 0.1875rem solid var(--focus); outline-offset: 0.1875rem; }
+h1, h2, h3 { font-weight: 700; line-height: 1.35; text-wrap: balance; }
+.top { padding: 3rem 0 2rem; }
+h1 { font-size: 2.25rem; }
+.lead { margin-top: 1rem; max-width: 40em; font-size: 1.125rem; }
+.prefs { padding: 1.25rem 0 1.5rem; border-top: 0.0625rem solid var(--edge); }
+.prefs h2 { font-size: 1.25rem; }
+.sets { display: flex; flex-wrap: wrap; gap: 1rem 3rem; margin-top: 0.75rem; }
+.set legend { font-weight: 700; }
+.opts { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.375rem; }
+.opt { position: relative; display: block; }
+.opt input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.opt span { display: flex; align-items: center; min-height: 2.75rem; padding: 0.25rem 1rem; border: 0.125rem solid var(--edge); }
+.opt input:hover + span { text-decoration: underline; text-underline-offset: 0.25em; }
+.opt input:checked + span { background: var(--fill); color: var(--on-fill); border-color: var(--fill); font-weight: 700; }
+.opt input:focus-visible + span { outline: 0.1875rem solid var(--focus); outline-offset: 0.1875rem; }
+
+.ver { display: grid; gap: 2rem; padding: 3rem 0; border-top: 0.1875rem solid var(--ink); }
+.about h2 { font-size: 2.75rem; line-height: 1.2; }
+.about p { margin-top: 1rem; max-width: 34em; }
+.about .line { font-size: 1.25rem; font-weight: 700; line-height: 1.6; }
+.btn { display: inline-block; padding: 0.625rem 1.5rem; background: var(--fill); color: var(--on-fill); border: 0.125rem solid var(--fill); font-weight: 700; text-decoration: none; }
+.btn:hover { background: var(--sheet); color: var(--ink); border-color: var(--ink); text-decoration: underline; }
+.pics { display: grid; gap: 1.5rem 1.25rem; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+.pics figure { position: relative; grid-column: 1 / -1; }
+.pics .s-phone, .pics .s-phone2 { grid-column: auto; }
+.pics img { display: block; width: 100%; border: 0.0625rem solid var(--edge); background: var(--raise); }
+figcaption a { display: inline-block; padding: 0.5rem 0; min-width: 2.75rem; }
+figcaption a::after { content: ""; position: absolute; inset: 0; }   /* 點圖也能打開那一頁 */
+.pics figure:hover img { outline: 0.1875rem solid var(--ink); }
+@container site (min-width: 48rem) {
+  .pics { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .pics .s-index { grid-column: 1 / -1; }
+  .pics :is(.s-articles, .s-actions, .s-facts) { grid-column: span 4; }
+  .pics .s-phone { grid-column: 1 / span 3; grid-row: 3 / span 2; }
+  .pics .s-phone2 { grid-column: 4 / span 3; grid-row: 3 / span 2; }
+  .pics .s-dark { grid-column: 7 / span 6; grid-row: 3; }
+  .pics .s-high { grid-column: 7 / span 6; grid-row: 4; }
+}
+@container site (min-width: 72rem) {
+  .board { padding-left: 3rem; padding-right: 3rem; }
+  h1 { font-size: 3rem; }
+  .ver { grid-template-columns: 21rem minmax(0, 1fr); gap: 3.5rem; padding: 4rem 0; }
+  .about { position: sticky; top: 1.5rem; align-self: start; }
+  .about h2 { font-size: 3.5rem; }
+}
+
+.more { padding: 3rem 0 1rem; border-top: 0.1875rem solid var(--ink); }
+.more h2 { font-size: 1.75rem; }
+.more h3 { font-size: 1.125rem; }
+.more ul { padding-left: 1.25em; margin-top: 0.5rem; }
+.more li { margin-top: 0.375rem; max-width: 40em; }
+.table-wrap { margin-top: 1rem; overflow-x: auto; }
+table { width: 100%; min-width: 44rem; border-collapse: collapse; }
+caption { text-align: left; color: var(--ink2); padding-bottom: 0.75rem; }
+th, td { padding: 0.75rem 1.25rem 0.75rem 0; border-bottom: 0.0625rem solid var(--line); text-align: left; vertical-align: top; line-height: 1.65; }
+thead th { border-bottom: 0.125rem solid var(--ink); }
+tbody th { width: 11rem; }
+@container site (min-width: 56rem) { .two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem 3rem; } .two h2 { grid-column: 1 / -1; } }
+.two > div { margin-top: 1rem; }
+footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 0.0625rem solid var(--edge); color: var(--ink2); }

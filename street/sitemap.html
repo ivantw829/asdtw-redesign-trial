@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-trial="street" data-page="accessibility">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>網站導覽｜福爾摩沙自閉大公社（設計試作：路上）</title>
+<meta name="description" content="這一頁列出網站的所有頁面與主要章節，並說明如何用鍵盤的快速鍵在頁面區塊之間移動。">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/street-sign-0.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/street-road-0.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../shared/core.css">
+<link rel="stylesheet" href="street.css">
+<link rel="expect" href="#page-end" blocking="render">
+<script src="../shared/prefs.js"></script>
+<script src="../shared/ui.js" defer></script>
+<script src="street.js" defer></script>
+</head>
+<body class="k-page">
+<a class="skip" href="#main">跳到主要內容</a>
+<section class="trial" aria-label="設計試作"><p>設計試作，非正式網站</p><nav aria-label="切換設計版本"><ul><li><a href="../house/sitemap">屋裡</a></li><li><a href="../paper/sitemap">紙上</a></li><li><a href="sitemap" aria-current="page">路上</a></li><li><a href="https://asdtw.org/sitemap">現行網站<span class="visually-hidden">的同一頁</span></a></li><li><a href="../">三版比較</a></li></ul></nav></section>
+<div class="site">
+<div class="street">
+<header class="top"><a class="ak" href="#accesskey-u" id="accesskey-u" accesskey="U" title="上方功能區塊"><span aria-hidden="true">:::</span><span class="visually-hidden">上方功能區塊</span></a>
+<div class="bar"><a class="brand" href="./"><svg class="mark" viewBox="110 291 804 442" aria-hidden="true" focusable="false"><path fill="currentColor" d="M514.9 415.1C536.2 403.4 563.4 404.9 583.6 421C610.3 442.4 614.6 481.5 593.2 508.2C592.2 509.5 591.2 510.7 590.2 512C592.4 514.8 594.6 517.6 596.9 520.3C616.4 544.4 636.3 566 656.7 581.8C677.2 597.7 697.8 607.1 715.3 608.5C732.8 609.9 748.7 605.6 765 586.6C781.4 567.6 793.6 529.1 788.8 493.7C784.1 459.8 807.8 428.5 841.7 423.8C875.6 419.1 906.9 442.9 911.6 476.8C921 545.5 900.6 619 859.1 667.4C817.6 715.7 756.6 736.2 705.5 732.1C654.3 728 613.3 705.1 580.8 679.8C553.6 658.8 531.6 635.5 512 612.3C495.7 631.6 477.6 651 456.3 669.2C425.8 695.3 387.9 720 339.2 729.3C290.6 738.5 229.4 727.5 183.1 686C136.8 644.5 108.3 575.2 110.1 505.5C111.8 435.9 143.7 368.8 191.9 330.6C240.1 292.4 300.7 285.3 348.2 296.6C395.6 307.9 432.2 333.2 461.9 359.7C482 377.6 499.2 396.4 514.9 415.1ZM433.8 512C415.9 489.5 398 468.8 379.5 452.3C359.2 434.3 338.1 421.7 319.5 417.3C301 412.9 285.7 414.5 269 427.7C252.2 441 234.9 472.3 234 508.6C233.1 545 249.2 578.7 265.8 593.6C282.5 608.6 297.9 610.9 316.1 607.5C334.3 604 355.4 592.4 375.7 574.9C395.6 558 414.7 536 433.8 512Z"/><circle fill="currentColor" cx="690.2" cy="356.9" r="58"/></svg><span>福爾摩沙自閉大公社</span></a>
+<details class="settings" data-menu data-js hidden><summary>閱讀設定</summary><div class="set-box"><fieldset class="set set-text"><legend>字級</legend><div class="opts"><label class="opt opt-1"><input type="radio" name="text" value="1" checked data-pref="text"><span>標準</span></label><label class="opt opt-2"><input type="radio" name="text" value="2" data-pref="text"><span>大</span></label><label class="opt opt-3"><input type="radio" name="text" value="3" data-pref="text"><span>特大</span></label><label class="opt opt-4"><input type="radio" name="text" value="4" data-pref="text"><span>最大</span></label></div></fieldset><fieldset class="set set-theme"><legend>配色</legend><div class="opts"><label class="opt opt-system"><input type="radio" name="theme" value="system" checked data-pref="theme"><span>跟隨系統</span></label><label class="opt opt-light"><input type="radio" name="theme" value="light" data-pref="theme"><span>淺色</span></label><label class="opt opt-dark"><input type="radio" name="theme" value="dark" data-pref="theme"><span>深色</span></label><label class="opt opt-high"><input type="radio" name="theme" value="high" data-pref="theme"><span>高對比</span></label></div></fieldset><fieldset class="set set-own"><legend>一次看多少</legend><div class="opts"><label class="opt opt-all"><input type="radio" name="step" value="all" checked data-pref-own="step"><span>整頁</span></label><label class="opt opt-one"><input type="radio" name="step" value="one" data-pref-own="step"><span>一次一段</span></label></div><p class="set-note">有章節的頁面才會分段。</p></fieldset><fieldset class="set set-own"><legend>地面花紋</legend><div class="opts"><label class="opt opt-on"><input type="radio" name="tiles" value="on" checked data-pref-own="tiles"><span>顯示</span></label><label class="opt opt-off"><input type="radio" name="tiles" value="off" data-pref-own="tiles"><span>收起</span></label></div></fieldset></div></details>
+<ul class="langs" aria-label="語言"><li><a href="https://asdtw.org/en/sitemap" lang="en" hreflang="en">English</a></li><li><a href="https://asdtw.org/ja/sitemap" lang="ja" hreflang="ja">日本語</a></li></ul></div>
+<nav class="line at-8" aria-label="主要導覽"><ul><li><a href="./"><span>首頁</span></a></li><li><a href="about"><span>關於</span></a></li><li><a href="positions"><span>立場</span></a></li><li><a href="actions"><span>行動</span></a></li><li><a href="articles"><span>文章</span></a></li><li><a href="resources"><span>資源</span></a></li><li><a href="sponsor"><span>贊助</span></a></li><li class="here"><a href="accessibility" aria-current="true"><span>聯絡</span></a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1" class="way"><a class="ak" href="#accesskey-c" id="accesskey-c" accesskey="C" title="中央內容區塊"><span aria-hidden="true">:::</span><span class="visually-hidden">中央內容區塊</span></a>
+<div class="road way "><h1 class="paint">網站導覽</h1><p class="lead">這一頁列出網站的所有頁面與主要章節，並說明如何用鍵盤的快速鍵在頁面區塊之間移動。</p></div><div class="kerb way" aria-hidden="true"></div><div class="walk"><div class="side"><nav class="toc" aria-labelledby="toc-t" data-toc><p class="toc-title" id="toc-t">本頁章節</p><ol><li><a href="#accesskeys">定位點與快速鍵</a></li><li><a href="#pages">網站架構</a></li></ol></nav></div><div class="prose"><section class="part"><h2 id="accesskeys">定位點與快速鍵</h2><p>本網站依無障礙網頁設計原則建置，每一頁分成三個區塊，各區塊開頭都有一個定位點（平時隱藏，以鍵盤聚焦時顯示為「:::」），可以用快速鍵（Accesskey）直接跳過去：</p><ul>
+      <li>Alt＋U：上方功能區塊，包含網站名稱與主要導覽。</li>
+      <li>Alt＋C：中央內容區塊，也就是這一頁的主要內容。</li>
+      <li>Alt＋Z：下方功能區塊，包含社群連結、聯絡信箱、隱私說明、網站導覽與授權說明。</li>
+    </ul><p>不同瀏覽器與作業系統的按法不同，請把上面的 Alt 換成下列組合鍵：</p><ul>
+      <li>Windows 的 Chrome、Edge：Alt＋字母。</li>
+      <li>Windows 的 Firefox：Alt＋Shift＋字母。</li>
+      <li>macOS 的 Chrome、Edge、Firefox、Safari：Control＋Option＋字母。</li>
+    </ul><p>其他鍵盤操作：每一頁按一次 Tab 鍵會先出現「跳到主要內容」連結；之後可以用 Tab 鍵往下、Shift＋Tab 鍵往上移動焦點，用 Enter 鍵開啟連結。最上方的「閱讀設定」可以調整字級與配色，詳見<a href="accessibility#prefs">無障礙與聯絡的閱讀設定說明</a>。</p></section><section class="part"><h2 id="pages">網站架構</h2><ul>
+      <li><a href="./" class="solo">首頁</a>
+        <ul>
+          <li><a href="./#who" class="solo">我們是誰</a></li>
+          <li><a href="./#recent" class="solo">最近的行動</a></li>
+          <li><a href="./#latest-articles" class="solo">最新文章</a></li>
+          <li><a href="./#explore" class="solo">探索更多</a></li>
+        </ul>
+      </li>
+      <li><a href="about" class="solo">關於與加入須知</a>
+        <ul>
+          <li><a href="about#about" class="solo">關於我們</a></li>
+          <li><a href="about#welcome" class="solo">我們歡迎誰</a></li>
+          <li><a href="about#roles" class="solo">身分組：自己選，自己決定</a></li>
+          <li><a href="about#order" class="solo">社群秩序</a></li>
+          <li><a href="about#join" class="solo">如何加入</a></li>
+        </ul>
+      </li>
+      <li><a href="faq" class="solo">常見問題</a>
+        <ul>
+          <li><a href="faq#joining" class="solo">加入資格與自我認同</a></li>
+          <li><a href="faq#discord" class="solo">在 Discord 社群裡的參與方式</a></li>
+          <li><a href="faq#community" class="solo">社群定位與外部合作</a></li>
+        </ul>
+      </li>
+      <li><a href="positions" class="solo">我們的立場</a>
+        <ul>
+          <li><a href="positions#subject" class="solo">一、以障礙者與性少數為主體</a></li>
+          <li><a href="positions#nothing-about-us" class="solo">二、沒有我們的參與，不要替我們做決定</a></li>
+          <li><a href="positions#ableism" class="solo">三、反對健全主義</a></li>
+          <li><a href="positions#praxis" class="solo">四、重視實踐</a></li>
+          <li><a href="positions#references" class="solo">參考資料</a></li>
+        </ul>
+      </li>
+      <li><a href="glossary" class="solo">核心概念與詞彙表</a>
+        <ul>
+          <li><a href="glossary#paradigms" class="solo">典範與理論視角</a></li>
+          <li><a href="glossary#lived-experience" class="solo">日常經驗與特質詞彙</a></li>
+          <li><a href="glossary#rights-praxis" class="solo">權利與倡議實踐</a></li>
+        </ul>
+      </li>
+      <li><a href="migrant-fact-check" class="solo">外籍移工事實查核專區</a>
+        <ul>
+          <li><a href="migrant-fact-check#insurance" class="solo">勞保、健保與稅</a></li>
+          <li><a href="migrant-fact-check#pregnancy" class="solo">懷孕、生育與健檢</a></li>
+          <li><a href="migrant-fact-check#shelter" class="solo">安置中心與 NGO</a></li>
+          <li><a href="migrant-fact-check#absconding" class="solo">失聯（逃逸）</a></li>
+          <li><a href="migrant-fact-check#wages" class="solo">薪資、零付費與國際比較</a></li>
+          <li><a href="migrant-fact-check#fund" class="solo">就業安定基金</a></li>
+          <li><a href="migrant-fact-check#rights" class="solo">工會、集會與居留</a></li>
+          <li><a href="migrant-fact-check#method" class="solo">方法與利益揭露</a></li>
+        </ul>
+      </li>
+      <li><a href="actions" class="solo">行動紀錄</a></li>
+      <li><a href="articles" class="solo">文章</a>
+        <ul>
+          <li><a href="https://asdtw.org/feed.xml" class="solo">文章訂閱源（Atom）</a></li>
+        </ul>
+      </li>
+      <li><a href="resources" class="solo">支持與求助資源</a>
+        <ul>
+          <li><a href="resources#crisis" class="solo">緊急心理支持與文字協談</a></li>
+          <li><a href="resources#healthcare" class="solo">就醫、評估與心理諮商</a></li>
+          <li><a href="resources#rights" class="solo">障礙權利、合理調整與法律扶助</a></li>
+          <li><a href="resources#lgbtq" class="solo">多元性別支持資源</a></li>
+        </ul>
+      </li>
+      <li><a href="directory" class="solo">倡議者名錄與友站</a>
+        <ul>
+          <li><a href="directory#advocates" class="solo">自我倡議者</a></li>
+          <li><a href="directory#allies" class="solo">神經多樣性盟友</a></li>
+          <li><a href="directory#register" class="solo">申請登錄與修改資料</a></li>
+          <li><a href="directory#projects" class="solo">技術支援專案與站內工具</a></li>
+        </ul>
+      </li>
+      <li><a href="collaborate" class="solo">合作、採訪與研究須知</a>
+        <ul>
+          <li><a href="collaborate#principles" class="solo">基本原則</a></li>
+          <li><a href="collaborate#research" class="solo">學術研究與問卷、受訪者招募</a></li>
+          <li><a href="collaborate#media" class="solo">媒體採訪與文章轉載</a></li>
+          <li><a href="collaborate#solidarity" class="solo">公民團體連署與行動合作</a></li>
+          <li><a href="collaborate#naming" class="solo">社群標準名稱與標誌規範</a></li>
+        </ul>
+      </li>
+      <li><a href="sponsor" class="solo">贊助我們</a>
+        <ul>
+          <li><a href="sponsor#how" class="solo">目前的贊助方式</a></li>
+          <li><a href="sponsor#transparency" class="solo">款項的公開</a></li>
+          <li><a href="sponsor#verify" class="solo">確認是官方管道</a></li>
+        </ul>
+      </li>
+      <li><a href="anti-fraud" class="solo">防詐騙聲明</a>
+        <ul>
+          <li><a href="anti-fraud#official" class="solo">官方帳號與網址</a></li>
+          <li><a href="anti-fraud#money" class="solo">捐款、活動費用與周邊</a></li>
+          <li><a href="anti-fraud#account" class="solo">Discord 帳號安全</a></li>
+          <li><a href="anti-fraud#collab" class="solo">以本社群名義的合作與研究邀約</a></li>
+          <li><a href="anti-fraud#report" class="solo">遇到可疑情況怎麼辦</a></li>
+        </ul>
+      </li>
+      <li><a href="finances" class="solo">帳目公開</a>
+        <ul>
+          <li><a href="finances#guide" class="solo">閱讀說明</a></li>
+        </ul>
+      </li>
+      <li><a href="accessibility" class="solo">無障礙與聯絡</a>
+        <ul>
+          <li><a href="accessibility#prefs" class="solo">閱讀設定怎麼用</a></li>
+          <li><a href="accessibility#measures" class="solo">已做的措施</a></li>
+          <li><a href="accessibility#limits" class="solo">尚未做到的地方</a></li>
+          <li><a href="accessibility#contact" class="solo">聯絡我們</a></li>
+          <li><a href="accessibility#privacy" class="solo">隱私說明</a></li>
+        </ul>
+      </li>
+      <li><a href="sitemap" class="solo">網站導覽（本頁）</a></li>
+    </ul></section></div></div>
+<i class="stop-tile" aria-hidden="true"></i>
+</main>
+<footer class="end"><a class="ak" href="#accesskey-z" id="accesskey-z" accesskey="Z" title="下方功能區塊"><span aria-hidden="true">:::</span><span class="visually-hidden">下方功能區塊</span></a>
+<nav class="end-links" aria-label="頁尾導覽"><div><h2 id="ft0">認識社群</h2><ul aria-labelledby="ft0"><li><a href="about">關於與加入須知</a></li><li><a href="faq">常見問題</a></li><li><a href="positions">我們的立場</a></li><li><a href="glossary">核心概念與詞彙表</a></li></ul></div><div><h2 id="ft1">資源與行動</h2><ul aria-labelledby="ft1"><li><a href="resources">支持與求助資源</a></li><li><a href="directory">倡議者名錄與友站</a></li><li><a href="actions">行動紀錄</a></li><li><a href="articles">文章</a></li><li><a href="migrant-fact-check">外籍移工事實查核專區</a></li></ul></div><div><h2 id="ft2">支持社群</h2><ul aria-labelledby="ft2"><li><a href="sponsor">贊助我們</a></li><li><a href="finances">帳目公開</a></li><li><a href="anti-fraud">防詐騙聲明</a></li></ul></div><div><h2 id="ft3">網站與合作</h2><ul aria-labelledby="ft3"><li><a href="collaborate">合作、採訪與研究須知</a></li><li><a href="accessibility">無障礙與聯絡</a></li><li><a href="accessibility#privacy">隱私說明</a></li><li><a href="sitemap">網站導覽</a></li></ul></div></nav>
+<div class="plates"><h2 id="ft4">社群平台與聯絡</h2><ul aria-labelledby="ft4"><li><a href="https://discord.gg/NV6Y4vcUNt" target="_blank" rel="noopener">加入 Discord<span class="visually-hidden">（另開新視窗）</span></a></li><li><a href="https://bsky.app/profile/asdtw.org" target="_blank" rel="noopener">Bluesky<span class="visually-hidden">（另開新視窗）</span></a></li><li><a href="https://www.instagram.com/asdtw_org/" target="_blank" rel="noopener">Instagram<span class="visually-hidden">（另開新視窗）</span></a></li><li><a href="https://www.threads.com/@asdtw_org" target="_blank" rel="noopener">Threads<span class="visually-hidden">（另開新視窗）</span></a></li><li><a href="https://www.facebook.com/profile.php?id=61597077491814" target="_blank" rel="noopener">Facebook<span class="visually-hidden">（另開新視窗）</span></a></li><li><a href="mailto:info@asdtw.org">info@asdtw.org</a></li></ul></div>
+<div class="colophon"><p><span class="ph">福爾摩沙自閉大公社</span>　<span class="ph">建立於 2026 年 7 月 31 日</span></p><p>本站文章採用 <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant" target="_blank" rel="noopener">CC BY-NC-ND 4.0 授權<span class="visually-hidden">（另開新視窗）</span></a>，綱領、標誌與其他內容保留所有權利，本站所有繪師皆不接受 AI 二次創作；網站原始碼採用 <a href="https://github.com/ivantw829/asdtw-org/blob/main/LICENSE" target="_blank" rel="noopener">MIT 授權<span class="visually-hidden">（另開新視窗）</span></a>。</p></div>
+<svg class="manhole" viewBox="0 0 400 400" aria-hidden="true" focusable="false"><g class="iron"><circle cx="200" cy="200" r="194"/><circle cx="200" cy="200" r="122"/><path d="M342.0 200.0L376.0 200.0"/><path d="M339.3 227.7L372.6 234.3"/><path d="M331.2 254.3L362.6 267.4"/><path d="M318.1 278.9L346.3 297.8"/><path d="M300.4 300.4L324.5 324.5"/><path d="M278.9 318.1L297.8 346.3"/><path d="M254.3 331.2L267.4 362.6"/><path d="M227.7 339.3L234.3 372.6"/><path d="M200.0 342.0L200.0 376.0"/><path d="M172.3 339.3L165.7 372.6"/><path d="M145.7 331.2L132.6 362.6"/><path d="M121.1 318.1L102.2 346.3"/><path d="M99.6 300.4L75.5 324.5"/><path d="M81.9 278.9L53.7 297.8"/><path d="M68.8 254.3L37.4 267.4"/><path d="M60.7 227.7L27.4 234.3"/><path d="M58.0 200.0L24.0 200.0"/><path d="M60.7 172.3L27.4 165.7"/><path d="M68.8 145.7L37.4 132.6"/><path d="M81.9 121.1L53.7 102.2"/><path d="M99.6 99.6L75.5 75.5"/><path d="M121.1 81.9L102.2 53.7"/><path d="M145.7 68.8L132.6 37.4"/><path d="M172.3 60.7L165.7 27.4"/><path d="M200.0 58.0L200.0 24.0"/><path d="M227.7 60.7L234.3 27.4"/><path d="M254.3 68.8L267.4 37.4"/><path d="M278.9 81.9L297.8 53.7"/><path d="M300.4 99.6L324.5 75.5"/><path d="M318.1 121.1L346.3 102.2"/><path d="M331.2 145.7L362.6 132.6"/><path d="M339.3 172.3L372.6 165.7"/></g><g transform="translate(200 200) scale(.2) translate(-512 -512)"><path class="logo" d="M514.9 415.1C536.2 403.4 563.4 404.9 583.6 421C610.3 442.4 614.6 481.5 593.2 508.2C592.2 509.5 591.2 510.7 590.2 512C592.4 514.8 594.6 517.6 596.9 520.3C616.4 544.4 636.3 566 656.7 581.8C677.2 597.7 697.8 607.1 715.3 608.5C732.8 609.9 748.7 605.6 765 586.6C781.4 567.6 793.6 529.1 788.8 493.7C784.1 459.8 807.8 428.5 841.7 423.8C875.6 419.1 906.9 442.9 911.6 476.8C921 545.5 900.6 619 859.1 667.4C817.6 715.7 756.6 736.2 705.5 732.1C654.3 728 613.3 705.1 580.8 679.8C553.6 658.8 531.6 635.5 512 612.3C495.7 631.6 477.6 651 456.3 669.2C425.8 695.3 387.9 720 339.2 729.3C290.6 738.5 229.4 727.5 183.1 686C136.8 644.5 108.3 575.2 110.1 505.5C111.8 435.9 143.7 368.8 191.9 330.6C240.1 292.4 300.7 285.3 348.2 296.6C395.6 307.9 432.2 333.2 461.9 359.7C482 377.6 499.2 396.4 514.9 415.1ZM433.8 512C415.9 489.5 398 468.8 379.5 452.3C359.2 434.3 338.1 421.7 319.5 417.3C301 412.9 285.7 414.5 269 427.7C252.2 441 234.9 472.3 234 508.6C233.1 545 249.2 578.7 265.8 593.6C282.5 608.6 297.9 610.9 316.1 607.5C334.3 604 355.4 592.4 375.7 574.9C395.6 558 414.7 536 433.8 512Z"/><circle class="logo" cx="690.2" cy="356.9" r="58"/></g></svg>
+</footer>
+</div>
+</div>
+<span id="page-end" hidden></span>
+</body>
+</html>
