@@ -43,13 +43,10 @@ python3 -m http.server 8000
 - `index.html`：三版比較頁。
 - `house/`、`paper/`、`street/`：三個版本。
 - `shared/`、`fonts/`、`shots/`、`assets/`：共用程式、標題字型、比較頁截圖、圖片。
+- `source/`：產生器、樣板與檢測工具。
 - `tools/export.py`：匯出程式。
 
-網頁都是產物，不要直接改。產生器在 [asdtw-org 的 `style/redesign-trial` 分支](https://github.com/ivantw829/asdtw-org/tree/style/redesign-trial/trial)，改完之後重新匯出：
-
-```bash
-python3 tools/export.py <asdtw-org 的資料夾>
-```
+網頁都是產物，不要直接改。要改就改 `source/` 裡的產生器，做法見 [source/README.md](source/README.md)。
 
 ## 授權
 
@@ -57,7 +54,7 @@ python3 tools/export.py <asdtw-org 的資料夾>
 
 | 範圍 | 授權 |
 | --- | --- |
-| 網站原始碼（HTML 結構、CSS、JavaScript、匯出程式） | [MIT](LICENSE) |
+| 網站原始碼（HTML 結構、CSS、JavaScript、產生器與匯出程式） | [MIT](LICENSE) |
 | 文章（各版的 `articles/`） | [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.zh-hant)，著作權屬各篇作者，以社群名義發表的文章屬福爾摩沙自閉大公社 |
 | 綱領、標誌與其他品牌素材、各頁文案 | 福爾摩沙自閉大公社保留所有權利；所有繪師皆不接受 AI 二次創作 |
 | 標題字型（`fonts/`） | 不屬於以上授權，另採 [SIL Open Font License](fonts/OFL.txt) |

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""把 asdtw-org 的 style/redesign-trial 分支裡的 trial/ 匯出成可獨立架設的網站。
+"""把 asdtw-org 資料夾裡的 trial/（準備方式見 source/README.md）匯出成可獨立架設的網站。
 
 用法：python3 tools/export.py <asdtw-org 的資料夾>
 - 試作頁之間的連結與素材改成相對路徑，放在任何網址底下都能用。
